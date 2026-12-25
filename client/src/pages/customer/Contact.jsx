@@ -10,7 +10,7 @@ import useSEO from '../../hooks/useSEO';
 const BUSINESS_PHONE = '0427563913';
 const BUSINESS_PHONE_FORMATTED = '0427 563 913';
 const BUSINESS_EMAIL = 'info@autocareonwheels.com.au';
-const BUSINESS_ADDRESS = '10 Muntz St, Chisholm ACT 2905';
+const BUSINESS_ADDRESS = '3 Allcot Pl, Conder ACT 2906';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -55,16 +55,16 @@ const Contact = () => {
         'email': 'info@autocareonwheels.com.au',
         'address': {
           '@type': 'PostalAddress',
-          'streetAddress': '10 Muntz St',
-          'addressLocality': 'Chisholm',
+          'streetAddress': '3 Allcot Pl',
+          'addressLocality': 'Conder',
           'addressRegion': 'ACT',
-          'postalCode': '2905',
+          'postalCode': '2906',
           'addressCountry': 'AU'
         },
         'geo': {
           '@type': 'GeoCoordinates',
-          'latitude': -35.4208,
-          'longitude': 149.1274
+          'latitude': -35.4595,
+          'longitude': 149.1008
         },
         'areaServed': [
           'Canberra',
@@ -188,7 +188,7 @@ const Contact = () => {
               </div>
               <div className="flex items-center space-x-3 text-xs font-bold">
                 <a
-                  href="https://maps.app.goo.gl/w3SQ7VsSin5gGsND6"
+                  href="https://www.google.com/maps/search/?api=1&query=3+Allcot+Pl,+Conder+ACT+2906"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-accent hover:underline hover:text-white transition-colors"
@@ -197,7 +197,7 @@ const Contact = () => {
                 </a>
                 <span className="text-gray-600">|</span>
                 <a
-                  href="http://maps.apple.com/?q=10+Muntz+St,+Chisholm+ACT+2905"
+                  href="http://maps.apple.com/?q=3+Allcot+Pl,+Conder+ACT+2906"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-accent hover:underline hover:text-white transition-colors"
@@ -466,7 +466,7 @@ const Contact = () => {
                 <div className="w-full h-64 rounded-xl overflow-hidden">
                   <iframe
                     title="AutoCare on Wheels Canberra Base Location"
-                    src="https://maps.google.com/maps?q=Autocare+on+wheels,+10+Muntz+St,+Chisholm+ACT+2905&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                    src="https://maps.google.com/maps?q=Autocare+on+wheels,+3+Allcot+Pl,+Conder+ACT+2906&t=&z=14&ie=UTF8&iwloc=&output=embed"
                     width="100%"
                     height="100%"
                     style={{ border: 0, filter: 'grayscale(0.2)' }}

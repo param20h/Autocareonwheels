@@ -80,10 +80,10 @@ const ServicePage = () => {
             'url': 'https://www.autocareonwheels.com.au/',
             'address': {
               '@type': 'PostalAddress',
-              'streetAddress': '10 Muntz St',
-              'addressLocality': 'Chisholm',
+              'streetAddress': '3 Allcot Pl',
+              'addressLocality': 'Conder',
               'addressRegion': 'ACT',
-              'postalCode': '2905',
+              'postalCode': '2906',
               'addressCountry': 'AU'
             }
           },
