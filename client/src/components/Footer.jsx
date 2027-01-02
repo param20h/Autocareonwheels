@@ -90,7 +90,7 @@ const Footer = () => {
 
         {/* Bottom Bar */}
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
-          <p>© 2026 AutoCare on Wheels. All rights reserved.</p>
+          <p>© 2027 AutoCare on Wheels. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <Link to="/contact" className="hover:text-accent transition-colors">Contact</Link>
             <Link to="/privacy" className="hover:text-accent transition-colors">Privacy Policy</Link>
